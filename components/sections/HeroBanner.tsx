@@ -18,17 +18,16 @@ export default function HeroBanner() {
           </h1>
 
           <p className="hero-sub">
-            Celebrating 80 years of Holy Child excellence. Join thousands of
-            alumni across the globe — reconnect, give back, and be part of
-            something larger than yourself.
+            Join thousands of alumni across the globe — reconnect, give back,
+            and be part of something larger than yourself.
           </p>
 
           <div className="hero-actions">
             <Link href="/register" className="hero-btn-primary">
               Register as alumni
             </Link>
-            <Link href="/anniversary" className="hero-btn-outline">
-              80th Anniversary →
+            <Link href="/get-involved" className="hero-btn-outline">
+              Get involved →
             </Link>
           </div>
 
@@ -64,12 +63,6 @@ export default function HeroBanner() {
                 sizes="(max-width: 1023px) 80vw, 40vw"
                 className="hero-img"
               />
-            </div>
-
-            {/* Floating anniversary badge — overlaps image edge */}
-            <div className="hero-badge">
-              <span className="hero-badge-num">80</span>
-              <span className="hero-badge-lbl">Years</span>
             </div>
 
             {/* Floating stat card — bottom left overlap */}
